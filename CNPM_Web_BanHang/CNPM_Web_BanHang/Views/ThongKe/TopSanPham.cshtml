@@ -1,0 +1,93 @@
+﻿@model List<CNPM_Web_BanHang.Models.TopSanPhamViewModel>
+@{
+    ViewBag.Title = "Top 5 sản phẩm bán chạy";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+
+<h2 class="mb-4">🏆 Top 5 sản phẩm bán chạy năm @ViewBag.Nam</h2>
+<div class="row">
+    <div class="col-4">
+        <form method="get" class="mb-4">
+            <label>Chọn năm:</label>
+            <input type="number" name="nam" value="@ViewBag.Nam"
+                   class="form-control d-inline w-50" />
+            <button type="submit" class="btn btn-primary ms-2">Xem</button>
+        </form>
+    </div>
+
+    <div class="col-8">
+        @Html.ActionLink("Quay lại", "DoanhThuNam", null, new { @class = "btn btn-success" })
+    </div>
+</div>
+&nbsp;
+<div class="row">
+    <!-- BIỂU ĐỒ -->
+    <div class="col-md-6">
+        <div class="card p-3">
+            <canvas id="topSPChart" height="300"></canvas>
+        </div>
+    </div>
+
+    <!-- BẢNG -->
+    <div class="col-md-6">
+        <table class="table table-bordered table-striped">
+            <thead class="table-dark">
+                <tr>
+                    <th>#</th>
+                    <th>Sản phẩm</th>
+                    <th>Số lượng bán</th>
+                    <th>Doanh thu (VNĐ)</th>
+                </tr>
+            </thead>
+            <tbody>
+                @if (!Model.Any())
+                {
+                    <tr>
+                        <td colspan="4" class="text-center text-danger">Không có dữ liệu</td>
+                    </tr>
+                }
+                else
+                {
+                    int i = 1;
+                    foreach (var item in Model)
+                    {
+                        <tr>
+                            <td>@i</td>
+                            <td>@item.TenSP</td>
+                            <td>@item.TongSoLuong</td>
+                            <td>@String.Format("{0:N0}", item.DoanhThu)</td>
+                        </tr>
+                        i++;
+                    }
+                }
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<!-- Chart.js -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script>
+    const ctx = document.getElementById('topSPChart').getContext('2d');
+
+    new Chart(ctx, {
+        type: 'bar',
+        data: {
+            labels: @Html.Raw(Newtonsoft.Json.JsonConvert.SerializeObject(ViewBag.Labels)),
+            datasets: [{
+                label: 'Số lượng bán',
+                data: @Html.Raw(Newtonsoft.Json.JsonConvert.SerializeObject(ViewBag.Values)),
+                backgroundColor: 'rgba(255, 159, 64, 0.7)'
+            }]
+        },
+        options: {
+            responsive: true,
+            scales: {
+                y: {
+                    beginAtZero: true
+                }
+            }
+        }
+    });
+</script>

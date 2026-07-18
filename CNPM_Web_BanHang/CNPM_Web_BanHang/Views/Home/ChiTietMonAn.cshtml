@@ -1,0 +1,104 @@
+﻿
+@{
+    ViewBag.Title = "ChiTietMonAn";
+    Layout = "~/Views/Shared/_LayoutPage.cshtml";
+    var monAn = ViewBag.MonAn as CNPM_Web_BanHang.Models.MonAn;
+    var nguyenLieu = ViewBag.NguyenLieu as List<string>;
+    var isLoggedIn = Session["User"] != null;
+    var daYeuThich = ViewBag.DaYeuThich ?? false;
+    ViewBag.Title = monAn.TenMonAn;
+}
+<div class="container mt-4">
+    @* Thông báo *@
+    @if (TempData["Success"] != null)
+    {
+        <div class="alert alert-success">
+            @TempData["Success"]
+        </div>
+    }
+    @if (TempData["Error"] != null)
+    {
+        <div class="alert alert-danger">
+            @TempData["Error"]
+        </div>
+    }
+    @if (TempData["Info"] != null)
+    {
+        <div class="alert alert-info">
+            @TempData["Info"]
+        </div>
+    }
+
+    <h2>@monAn.TenMonAn</h2>
+
+    <div class="row mt-3">
+        <div class="col-md-5">
+            <img src="@Url.Content("~/Content/Images/" + monAn.HinhAnh)" class="img-fluid rounded" />
+        </div>
+
+        <div class="col-md-7">
+            <p><strong>Thời gian nấu:</strong> @monAn.ThoiGianNau</p>
+            <p><strong>Số người ăn: </strong>@monAn.SoNguoi  người</p>
+            <p><strong>Calo:</strong> @monAn.Calo</p>
+            <p><strong>Loại:</strong> @monAn.LoaiMonAn</p>
+
+            <h4 class="mt-4">Nguyên liệu:</h4>
+            <ul>
+                @if (nguyenLieu != null && nguyenLieu.Any())
+                {
+                    foreach (var nl in nguyenLieu)
+                    {
+                        <li>@nl</li>
+                    }
+                }
+                else
+                {
+                    <li class="text-muted">Chưa có thông tin nguyên liệu</li>
+                }
+            </ul>
+        </div>
+    </div>
+
+    <div class="row mt-4">
+        <div class="col-12">
+            <h4>Cách làm:</h4>
+            @if (!string.IsNullOrEmpty(monAn.CongThuc))
+            {
+                <p style="white-space: pre-line;">@monAn.CongThuc</p>
+            }
+            else
+            {
+                <p class="text-muted">Chưa có hướng dẫn chi tiết</p>
+            }
+        </div>
+    </div>
+
+    <div class="row mt-4 mb-4">
+        <div class="col-12">
+            <a href="@Url.Action("Index", "Home")" class="btn btn-secondary">← Quay lại</a>
+
+            @* NÚT THÊM YÊU THÍCH - CHỈ HIỆN KHI ĐĂNG NHẬP *@
+            @if (isLoggedIn)
+            {
+                if (daYeuThich)
+                {
+                    @* ĐÃ YÊU THÍCH - NÚT XANH LÁ *@
+                    <button type="button" class="btn btn-success" disabled>
+                        Đã lưu vào món yêu thích
+                    </button>
+                }
+                else
+                {
+                    @* CHƯA YÊU THÍCH - NÚT ĐỎ *@
+                    <form method="post"
+                          action="@Url.Action("ThemYeuThich", "Home", new { id = monAn.MaMonAn })"
+                          style="display:inline;">
+                        <button type="submit" class="btn btn-danger">
+                            Lưu món yêu thích
+                        </button>
+                    </form>
+                }
+            }
+        </div>
+    </div>
+</div>

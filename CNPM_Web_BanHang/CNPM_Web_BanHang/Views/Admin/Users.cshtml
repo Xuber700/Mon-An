@@ -1,0 +1,120 @@
+﻿@model List<CNPM_Web_BanHang.Models.UserViewModel>
+
+@{
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+
+<h2>Quản lý người dùng</h2>
+
+<form method="get" class="row mb-3">
+    <div class="col-md-2">
+        <input name="idKeyword" class="form-control"
+               placeholder="Tìm theo ID"
+               value="@Request.QueryString["idKeyword"]" />
+    </div>
+    <div class="col-md-3">
+        <input name="nameKeyword" class="form-control"
+               placeholder="Tìm theo tên"
+               value="@Request.QueryString["nameKeyword"]" />
+    </div>
+    <div class="col-md-3">
+        <input name="gmailKeyword" class="form-control"
+               placeholder="Tìm theo Gmail"
+               value="@Request.QueryString["gmailKeyword"]" />
+    </div>
+    <div class="col-md-2">
+        <select name="role" class="form-select">
+            <option value="">-- Tất cả role --</option>
+            @foreach (var r in ViewBag.Roles)
+            {
+                <option value="@r.RoleName"
+                        @(Request.QueryString["role"] == r.RoleName ? "selected" : "")>
+                    @r.RoleName
+                </option>
+            }
+        </select>
+    </div>
+    <div class="col-md-2 d-flex">
+        <button class="btn btn-primary me-2">Tìm</button>
+        <a href="@Url.Action("Users","Admin")" class="btn btn-secondary">Đặt lại</a>
+    </div>
+</form>
+
+
+<div class="mb-3">
+    <a href="@Url.Action("Create", "Admin")" class="btn btn-success">
+        <i class="fa fa-plus"></i> Thêm người dùng mới
+    </a>
+</div>
+
+<table class="table table-bordered table-hover align-middle">
+    <thead>
+        <tr>
+            <th>Avatar</th>
+            <th>ID</th>
+            <th>Tên</th>
+            <th>Gmail</th>
+            <th>SDT</th>
+            <th>Địa chỉ</th>
+            <th>Role</th>
+            <th>Hành động</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var u in Model)
+        {
+            <tr>
+                <td>
+                    @if (!string.IsNullOrEmpty(u.Avatar))
+                    {
+                        <img src="@Url.Content("~/Content/Avatar/" + u.Avatar)"
+                             style="width:50px;height:50px;border-radius:50%;" />
+                    }
+                    else
+                    {
+                        <span>Chưa có</span>
+                    }
+                </td>
+                <td>@u.MaUser</td>
+                <td>@u.TenND</td>
+                <td>@u.Gmail</td>
+                <td>
+                    @if (!string.IsNullOrEmpty(u.SDT))
+                    {
+                        @u.SDT
+                    }
+                    else
+                    {
+                        <span>Chưa có</span>
+                    }
+                </td>
+                <td>
+                    @if (!string.IsNullOrEmpty(u.DiaChi))
+                    {
+                        @u.DiaChi
+                    }
+                    else
+                    {
+                        <span>Chưa có</span>
+                    }
+                </td>
+                <td>@u.RoleName</td>
+                <td>
+                    @if (u.Gmail != "admin@system.com")
+                    {
+                        <a class="btn btn-warning btn-sm"
+                           href="@Url.Action("Edit","Admin", new { id = u.MaUser })">
+                            Sửa
+                        </a>
+
+                        <a class="btn btn-danger btn-sm"
+                           href="@Url.Action("Delete","Admin", new { id = u.MaUser })"
+                           onclick="return confirm('Xóa người dùng này?')">
+                            Xóa
+                        </a>
+                    }
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

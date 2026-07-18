@@ -1,0 +1,64 @@
+﻿@model CNPM_Web_BanHang.Models.User
+
+@{
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+    ViewBag.Title = "Chỉnh sửa người dùng";
+}
+
+<h3>Chỉnh sửa người dùng</h3>
+<hr />
+
+@using (Html.BeginForm("Edit", "Admin", FormMethod.Post, new { enctype = "multipart/form-data" }))
+{
+    <input type="hidden" name="MaUser" value="@Model.MaUser" />
+
+    <div class="mb-3">
+        <label class="form-label">Tên người dùng</label>
+        <input name="TenND" value="@Model.TenND" class="form-control" required />
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Số điện thoại</label>
+        <input name="SDT" value="@Model.SDT" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Địa chỉ</label>
+        <input name="DiaChi" value="@Model.DiaChi" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Email (Gmail)</label>
+        <input class="form-control" value="@ViewBag.Gmail" disabled />
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Avatar hiện tại</label><br />
+        @if (!string.IsNullOrEmpty(Model.Avatar))
+        {
+            <img src="@Url.Content("~/Content/avatars/" + Model.Avatar)" alt="Avatar" style="width:100px;height:100px;" />
+        }
+        else
+        {
+            <span>Chưa có avatar</span>
+        }
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Chọn avatar mới</label>
+        <input type="file" name="AvatarFile" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Role</label>
+        <select name="RoleID" class="form-select">
+            @foreach (var r in ViewBag.Roles)
+            {
+                <option value="@r.RoleID" @(ViewBag.CurrentRole == r.RoleName ? "selected" : "")>@r.RoleName</option>
+            }
+        </select>
+    </div>
+
+    <button type="submit" class="btn btn-success">Lưu</button>
+    <a href="@Url.Action("Users","Admin")" class="btn btn-secondary">Quay lại</a>
+}

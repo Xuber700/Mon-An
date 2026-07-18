@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "CNPM_Web_BanHang\\CNPM_Web_BanHang.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "GoiYMonAn\\GoiYMonAn.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

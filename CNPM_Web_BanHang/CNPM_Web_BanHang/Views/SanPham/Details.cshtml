@@ -1,0 +1,32 @@
+﻿@model CNPM_Web_BanHang.Models.SanPham
+@{
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+<h2>Chi tiết Sản phẩm</h2>
+
+<div class="card p-4">
+    <div class="row">
+        <!-- Ảnh bên trái -->
+        <div class="col-md-5 text-center">
+            <img src="@Url.Content("~/Content/Images/" + Model.ImageSP)"
+                 alt="@Model.TenSP"
+                 class="img-fluid rounded"
+                 style="max-width:380px; object-fit:cover;" />
+        </div>
+
+        <!-- Thông tin bên phải -->
+        <div class="col-md-7">
+            <p><b>Tên:</b> @(Model.TenSP ?? "—")</p>
+            <p><b>Giá:</b> @String.Format("{0:N0} VNĐ", Model.GiaSP)</p>
+            <p><b>Loại:</b> @(Model.LoaiSP?.TenLoai ?? "—")</p>
+            <p><b>Xuất xứ:</b> @(Model.XuatXu?.NoiXuatXu ?? "—")</p>
+            <p><b>Đơn vị tính:</b> @(Model.DonViTinh?.TenDVT ?? "—")</p>
+
+
+        </div>
+        <div class="mt-4">
+            @Html.ActionLink("Quay lại", "Index", null, new { @class = "btn btn-secondary" })
+        </div>
+    </div>
+</div>
+

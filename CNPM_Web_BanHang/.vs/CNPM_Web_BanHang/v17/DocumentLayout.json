@@ -1,0 +1,233 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Downloads\\Nhom3_SourceCode\\CNPM_Web_BanHang\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EF6C5EA9-37CE-477C-A320-79B74DF4EC47}|CNPM_Web_BanHang\\CNPM_Web_BanHang.csproj|c:\\users\\admin\\downloads\\nhom3_sourcecode\\cnpm_web_banhang\\cnpm_web_banhang\\controllers\\giohangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF6C5EA9-37CE-477C-A320-79B74DF4EC47}|CNPM_Web_BanHang\\CNPM_Web_BanHang.csproj|solutionrelative:cnpm_web_banhang\\controllers\\giohangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF6C5EA9-37CE-477C-A320-79B74DF4EC47}|CNPM_Web_BanHang\\CNPM_Web_BanHang.csproj|C:\\Users\\Admin\\Downloads\\Nhom3_SourceCode\\CNPM_Web_BanHang\\cnpm_web_banhang\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF6C5EA9-37CE-477C-A320-79B74DF4EC47}|CNPM_Web_BanHang\\CNPM_Web_BanHang.csproj|solutionrelative:cnpm_web_banhang\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF6C5EA9-37CE-477C-A320-79B74DF4EC47}|CNPM_Web_BanHang\\CNPM_Web_BanHang.csproj|C:\\Users\\Admin\\Downloads\\Nhom3_SourceCode\\CNPM_Web_BanHang\\cnpm_web_banhang\\controllers\\taikhoancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF6C5EA9-37CE-477C-A320-79B74DF4EC47}|CNPM_Web_BanHang\\CNPM_Web_BanHang.csproj|solutionrelative:cnpm_web_banhang\\controllers\\taikhoancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF6C5EA9-37CE-477C-A320-79B74DF4EC47}|CNPM_Web_BanHang\\CNPM_Web_BanHang.csproj|C:\\Users\\Admin\\Downloads\\Nhom3_SourceCode\\CNPM_Web_BanHang\\cnpm_web_banhang\\controllers\\thongkecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF6C5EA9-37CE-477C-A320-79B74DF4EC47}|CNPM_Web_BanHang\\CNPM_Web_BanHang.csproj|solutionrelative:cnpm_web_banhang\\controllers\\thongkecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF6C5EA9-37CE-477C-A320-79B74DF4EC47}|CNPM_Web_BanHang\\CNPM_Web_BanHang.csproj|C:\\Users\\Admin\\Downloads\\Nhom3_SourceCode\\CNPM_Web_BanHang\\cnpm_web_banhang\\views\\taikhoan\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EF6C5EA9-37CE-477C-A320-79B74DF4EC47}|CNPM_Web_BanHang\\CNPM_Web_BanHang.csproj|solutionrelative:cnpm_web_banhang\\views\\taikhoan\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9551D712-E144-41E7-A5CA-A2DDDEA8B364}|GoiYMonAn\\GoiYMonAn.csproj|c:\\users\\admin\\downloads\\nhom3_sourcecode\\cnpm_web_banhang\\goiymonan\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9551D712-E144-41E7-A5CA-A2DDDEA8B364}|GoiYMonAn\\GoiYMonAn.csproj|solutionrelative:goiymonan\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF6C5EA9-37CE-477C-A320-79B74DF4EC47}|CNPM_Web_BanHang\\CNPM_Web_BanHang.csproj|C:\\Users\\Admin\\Downloads\\Nhom3_SourceCode\\CNPM_Web_BanHang\\cnpm_web_banhang\\views\\thongke\\topsanpham.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EF6C5EA9-37CE-477C-A320-79B74DF4EC47}|CNPM_Web_BanHang\\CNPM_Web_BanHang.csproj|solutionrelative:cnpm_web_banhang\\views\\thongke\\topsanpham.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF6C5EA9-37CE-477C-A320-79B74DF4EC47}|CNPM_Web_BanHang\\CNPM_Web_BanHang.csproj|C:\\Users\\Admin\\Downloads\\Nhom3_SourceCode\\CNPM_Web_BanHang\\cnpm_web_banhang\\views\\thongke\\doanhthunam.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EF6C5EA9-37CE-477C-A320-79B74DF4EC47}|CNPM_Web_BanHang\\CNPM_Web_BanHang.csproj|solutionrelative:cnpm_web_banhang\\views\\thongke\\doanhthunam.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF6C5EA9-37CE-477C-A320-79B74DF4EC47}|CNPM_Web_BanHang\\CNPM_Web_BanHang.csproj|C:\\Users\\Admin\\Downloads\\Nhom3_SourceCode\\CNPM_Web_BanHang\\cnpm_web_banhang\\views\\sanpham\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EF6C5EA9-37CE-477C-A320-79B74DF4EC47}|CNPM_Web_BanHang\\CNPM_Web_BanHang.csproj|solutionrelative:cnpm_web_banhang\\views\\sanpham\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF6C5EA9-37CE-477C-A320-79B74DF4EC47}|CNPM_Web_BanHang\\CNPM_Web_BanHang.csproj|C:\\Users\\Admin\\Downloads\\Nhom3_SourceCode\\CNPM_Web_BanHang\\cnpm_web_banhang\\views\\admin\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EF6C5EA9-37CE-477C-A320-79B74DF4EC47}|CNPM_Web_BanHang\\CNPM_Web_BanHang.csproj|solutionrelative:cnpm_web_banhang\\views\\admin\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF6C5EA9-37CE-477C-A320-79B74DF4EC47}|CNPM_Web_BanHang\\CNPM_Web_BanHang.csproj|C:\\Users\\Admin\\Downloads\\Nhom3_SourceCode\\CNPM_Web_BanHang\\cnpm_web_banhang\\controllers\\sanphamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF6C5EA9-37CE-477C-A320-79B74DF4EC47}|CNPM_Web_BanHang\\CNPM_Web_BanHang.csproj|solutionrelative:cnpm_web_banhang\\controllers\\sanphamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF6C5EA9-37CE-477C-A320-79B74DF4EC47}|CNPM_Web_BanHang\\CNPM_Web_BanHang.csproj|C:\\Users\\Admin\\Downloads\\Nhom3_SourceCode\\CNPM_Web_BanHang\\cnpm_web_banhang\\controllers\\goiycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF6C5EA9-37CE-477C-A320-79B74DF4EC47}|CNPM_Web_BanHang\\CNPM_Web_BanHang.csproj|solutionrelative:cnpm_web_banhang\\controllers\\goiycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF6C5EA9-37CE-477C-A320-79B74DF4EC47}|CNPM_Web_BanHang\\CNPM_Web_BanHang.csproj|C:\\Users\\Admin\\Downloads\\Nhom3_SourceCode\\CNPM_Web_BanHang\\cnpm_web_banhang\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF6C5EA9-37CE-477C-A320-79B74DF4EC47}|CNPM_Web_BanHang\\CNPM_Web_BanHang.csproj|solutionrelative:cnpm_web_banhang\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\Nhom3_SourceCode\\CNPM_Web_BanHang\\CNPM_Web_BanHang\\Views\\TaiKhoan\\login.cshtml",
+              "RelativeDocumentMoniker": "CNPM_Web_BanHang\\Views\\TaiKhoan\\login.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\Nhom3_SourceCode\\CNPM_Web_BanHang\\CNPM_Web_BanHang\\Views\\TaiKhoan\\login.cshtml",
+              "RelativeToolTip": "CNPM_Web_BanHang\\Views\\TaiKhoan\\login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-12T12:56:49.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\Nhom3_SourceCode\\CNPM_Web_BanHang\\CNPM_Web_BanHang\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "CNPM_Web_BanHang\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\Nhom3_SourceCode\\CNPM_Web_BanHang\\CNPM_Web_BanHang\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "CNPM_Web_BanHang\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T12:02:31.928Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "GoiYController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\Nhom3_SourceCode\\CNPM_Web_BanHang\\CNPM_Web_BanHang\\Controllers\\GoiYController.cs",
+              "RelativeDocumentMoniker": "CNPM_Web_BanHang\\Controllers\\GoiYController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\Nhom3_SourceCode\\CNPM_Web_BanHang\\CNPM_Web_BanHang\\Controllers\\GoiYController.cs",
+              "RelativeToolTip": "CNPM_Web_BanHang\\Controllers\\GoiYController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T12:02:29.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GioHangController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\Nhom3_SourceCode\\CNPM_Web_BanHang\\CNPM_Web_BanHang\\Controllers\\GioHangController.cs",
+              "RelativeDocumentMoniker": "CNPM_Web_BanHang\\Controllers\\GioHangController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\Nhom3_SourceCode\\CNPM_Web_BanHang\\CNPM_Web_BanHang\\Controllers\\GioHangController.cs",
+              "RelativeToolTip": "CNPM_Web_BanHang\\Controllers\\GioHangController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAowBAAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T09:51:07.253Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DoanhThuNam.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\Nhom3_SourceCode\\CNPM_Web_BanHang\\CNPM_Web_BanHang\\Views\\ThongKe\\DoanhThuNam.cshtml",
+              "RelativeDocumentMoniker": "CNPM_Web_BanHang\\Views\\ThongKe\\DoanhThuNam.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\Nhom3_SourceCode\\CNPM_Web_BanHang\\CNPM_Web_BanHang\\Views\\ThongKe\\DoanhThuNam.cshtml",
+              "RelativeToolTip": "CNPM_Web_BanHang\\Views\\ThongKe\\DoanhThuNam.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T12:33:25.527Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TopSanPham.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\Nhom3_SourceCode\\CNPM_Web_BanHang\\CNPM_Web_BanHang\\Views\\ThongKe\\TopSanPham.cshtml",
+              "RelativeDocumentMoniker": "CNPM_Web_BanHang\\Views\\ThongKe\\TopSanPham.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\Nhom3_SourceCode\\CNPM_Web_BanHang\\CNPM_Web_BanHang\\Views\\ThongKe\\TopSanPham.cshtml",
+              "RelativeToolTip": "CNPM_Web_BanHang\\Views\\ThongKe\\TopSanPham.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T12:33:07.369Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\Nhom3_SourceCode\\CNPM_Web_BanHang\\GoiYMonAn\\appsettings.json",
+              "RelativeDocumentMoniker": "GoiYMonAn\\appsettings.json",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\Nhom3_SourceCode\\CNPM_Web_BanHang\\GoiYMonAn\\appsettings.json",
+              "RelativeToolTip": "GoiYMonAn\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-18T12:03:09.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TaiKhoanController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\Nhom3_SourceCode\\CNPM_Web_BanHang\\CNPM_Web_BanHang\\Controllers\\TaiKhoanController.cs",
+              "RelativeDocumentMoniker": "CNPM_Web_BanHang\\Controllers\\TaiKhoanController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\Nhom3_SourceCode\\CNPM_Web_BanHang\\CNPM_Web_BanHang\\Controllers\\TaiKhoanController.cs",
+              "RelativeToolTip": "CNPM_Web_BanHang\\Controllers\\TaiKhoanController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwDwAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T12:02:37.788Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ThongKeController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\Nhom3_SourceCode\\CNPM_Web_BanHang\\CNPM_Web_BanHang\\Controllers\\ThongKeController.cs",
+              "RelativeDocumentMoniker": "CNPM_Web_BanHang\\Controllers\\ThongKeController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\Nhom3_SourceCode\\CNPM_Web_BanHang\\CNPM_Web_BanHang\\Controllers\\ThongKeController.cs",
+              "RelativeToolTip": "CNPM_Web_BanHang\\Controllers\\ThongKeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T12:02:40.69Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SanPhamController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\Nhom3_SourceCode\\CNPM_Web_BanHang\\CNPM_Web_BanHang\\Controllers\\SanPhamController.cs",
+              "RelativeDocumentMoniker": "CNPM_Web_BanHang\\Controllers\\SanPhamController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\Nhom3_SourceCode\\CNPM_Web_BanHang\\CNPM_Web_BanHang\\Controllers\\SanPhamController.cs",
+              "RelativeToolTip": "CNPM_Web_BanHang\\Controllers\\SanPhamController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T12:02:35.014Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\Nhom3_SourceCode\\CNPM_Web_BanHang\\CNPM_Web_BanHang\\Views\\SanPham\\Index.cshtml",
+              "RelativeDocumentMoniker": "CNPM_Web_BanHang\\Views\\SanPham\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\Nhom3_SourceCode\\CNPM_Web_BanHang\\CNPM_Web_BanHang\\Views\\SanPham\\Index.cshtml",
+              "RelativeToolTip": "CNPM_Web_BanHang\\Views\\SanPham\\Index.cshtml",
+              "ViewState": "AgIAADoAAAAAAAAAAAAwwGAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T12:30:25.222Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\Nhom3_SourceCode\\CNPM_Web_BanHang\\CNPM_Web_BanHang\\Views\\Admin\\Create.cshtml",
+              "RelativeDocumentMoniker": "CNPM_Web_BanHang\\Views\\Admin\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\Nhom3_SourceCode\\CNPM_Web_BanHang\\CNPM_Web_BanHang\\Views\\Admin\\Create.cshtml",
+              "RelativeToolTip": "CNPM_Web_BanHang\\Views\\Admin\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T12:19:59.671Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\Nhom3_SourceCode\\CNPM_Web_BanHang\\CNPM_Web_BanHang\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "CNPM_Web_BanHang\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\Nhom3_SourceCode\\CNPM_Web_BanHang\\CNPM_Web_BanHang\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "CNPM_Web_BanHang\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T12:01:59.929Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

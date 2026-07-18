@@ -1,0 +1,96 @@
+﻿@model List<CNPM_Web_BanHang.Models.SanPham>
+
+@{
+    ViewBag.Title = "Quản lý Sản phẩm";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+<style>
+    .invoice-table {
+        margin-top: 20px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        border-radius: 8px;
+        overflow: hidden;
+        font-size: 20px
+    }
+
+        .invoice-table thead th {
+            background-color: #343a40;
+            color: white;
+            font-weight: 600;
+            vertical-align: middle;
+        }
+
+    .invoice-row-total {
+        font-weight: 500;
+    }
+
+    .status-badge {
+        padding: 4px 8px;
+        border-radius: 5px;
+        font-weight: 600;
+        font-size: 0.8rem;
+    }
+
+    .table td, .table th {
+        vertical-align: middle;
+    }
+</style>
+<h2 class="mb-4">Quản lý Sản phẩm</h2>
+
+<div class="mb-3">
+    @Html.ActionLink("Thêm Sản phẩm", "Create", null, new { @class = "btn btn-success" })
+</div>
+
+@if (TempData["SuccessMessage"] != null)
+{
+    <div class="alert alert-success">@TempData["SuccessMessage"]</div>
+}
+
+
+<div class="invoice-table">
+    <table class="table table-hover table-striped mb-0">
+        <thead>
+            <tr>
+                <th>Ảnh</th>
+                <th>Tên sản phẩm</th>
+                <th>Loại sản phẩm</th>
+                <th>Giá</th>
+                <th style="width: 18%;">Thao tác</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var sp in Model)
+            {
+                <tr class="invoice-row-total">
+                    <td><img class="card-img-top" src="@Url.Content("~/Content/Images/" + sp.ImageSP)" alt="@sp.TenSP" style="height:100px;width:100px; object-fit:cover;" /></td>
+
+                    <td>@sp.TenSP</td>
+
+                    <td>@(sp.LoaiSP?.TenLoai ?? "—")</td>
+
+                    <td class="text-danger">@string.Format("{0:N0} ₫", sp.GiaSP)</td>
+
+                    <td>
+                        <div class="d-flex justify-content-between">
+                            <div>
+                                @Html.ActionLink("Chi tiết", "Details", new { id = sp.MaSP }, new { @class = "btn btn-outline-primary" })
+                                @Html.ActionLink("Sửa", "Edit", new { id = sp.MaSP }, new { @class = "btn btn-outline-warning ms-1" })
+                            </div>
+
+                            <div>
+                                @using (Html.BeginForm("Delete", "SanPham", FormMethod.Post,
+                                    new { onsubmit = "return confirm('Bạn có chắc muốn xóa sản phẩm này?');" }))
+                                {
+                                    @Html.AntiForgeryToken()
+                                    @Html.Hidden("id", sp.MaSP)
+                                    <button type="submit" class="btn btn-danger">Xóa</button>
+                                }
+                            </div>
+                        </div>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
+

@@ -1,0 +1,1006 @@
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\CNPM_Web_BanHang.dll.config
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\CNPM_Web_BanHang.dll
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\CNPM_Web_BanHang.pdb
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csc.exe
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csc.exe.config
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csc.rsp
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csi.exe
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csi.exe.config
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csi.rsp
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.Managed.Core.targets
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.AppContext.dll
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Collections.Immutable.dll
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Console.dll
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Globalization.Calendars.dll
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.IO.Compression.dll
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.IO.FileSystem.dll
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Net.Http.dll
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Net.Sockets.dll
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Reflection.Metadata.dll
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.ValueTuple.dll
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Xml.XmlDocument.dll
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Xml.XPath.dll
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\vbc.exe
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\vbc.exe.config
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\vbc.rsp
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\VBCSCompiler.exe
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\VBCSCompiler.exe.config
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\Microsoft.Web.Infrastructure.dll
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Helpers.dll
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Mvc.dll
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Razor.dll
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.Deployment.dll
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.dll
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.Razor.dll
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Razor.xml
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.xml
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.Deployment.xml
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.Razor.xml
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Helpers.xml
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Mvc.xml
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.csproj.AssemblyReference.cache
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.csproj.CoreCompileInputs.cache
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.csproj.CopyComplete
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.dll
+D:\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.pdb
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\CNPM_Web_BanHang.dll.config
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\CNPM_Web_BanHang.dll
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\CNPM_Web_BanHang.pdb
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csc.exe
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csc.exe.config
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csc.rsp
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csi.exe
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csi.exe.config
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csi.rsp
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.AppContext.dll
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Console.dll
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.IO.Compression.dll
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Net.Http.dll
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Net.Sockets.dll
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.ValueTuple.dll
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Xml.XPath.dll
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\vbc.exe
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\vbc.exe.config
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\vbc.rsp
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\VBCSCompiler.exe
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Helpers.dll
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Mvc.dll
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Razor.dll
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.Deployment.dll
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.dll
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.Razor.dll
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Razor.xml
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.xml
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.Deployment.xml
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.Razor.xml
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Helpers.xml
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Mvc.xml
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.csproj.AssemblyReference.cache
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web.C4B47A75.Up2Date
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.dll
+C:\Users\Admin\Downloads\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.pdb
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\CNPM_Web_BanHang.dll.config
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\CNPM_Web_BanHang.dll
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\CNPM_Web_BanHang.pdb
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csc.exe
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csc.exe.config
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csc.rsp
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csi.exe
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csi.exe.config
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csi.rsp
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.Managed.Core.targets
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.AppContext.dll
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Collections.Immutable.dll
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Console.dll
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Globalization.Calendars.dll
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.IO.Compression.dll
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.IO.FileSystem.dll
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Net.Http.dll
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Net.Sockets.dll
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Reflection.Metadata.dll
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.ValueTuple.dll
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Xml.XmlDocument.dll
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Xml.XPath.dll
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\vbc.exe
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\vbc.exe.config
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\vbc.rsp
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\VBCSCompiler.exe
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\VBCSCompiler.exe.config
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\Microsoft.Web.Infrastructure.dll
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Helpers.dll
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Mvc.dll
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Razor.dll
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.Deployment.dll
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.dll
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.Razor.dll
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Razor.xml
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.xml
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.Deployment.xml
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.Razor.xml
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Helpers.xml
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Mvc.xml
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.csproj.AssemblyReference.cache
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.csproj.CoreCompileInputs.cache
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web.C4B47A75.Up2Date
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.dll
+D:\Cnpm\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.pdb
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\CNPM_Web_BanHang.dll.config
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\CNPM_Web_BanHang.dll
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\CNPM_Web_BanHang.pdb
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csc.exe
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csc.exe.config
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csc.rsp
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csi.exe
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csi.exe.config
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csi.rsp
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.AppContext.dll
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Console.dll
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.IO.Compression.dll
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Net.Http.dll
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Net.Sockets.dll
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.ValueTuple.dll
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Xml.XPath.dll
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\vbc.exe
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\vbc.exe.config
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\vbc.rsp
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\VBCSCompiler.exe
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Helpers.dll
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Mvc.dll
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Razor.dll
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.Deployment.dll
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.dll
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.Razor.dll
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Razor.xml
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.xml
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.Deployment.xml
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.Razor.xml
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Helpers.xml
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Mvc.xml
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.csproj.AssemblyReference.cache
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web.C4B47A75.Up2Date
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.dll
+C:\Users\Admin\Downloads\DoAn_CNPM_Thanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.pdb
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\CNPM_Web_BanHang.dll.config
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\CNPM_Web_BanHang.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\CNPM_Web_BanHang.pdb
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csc.exe
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csc.exe.config
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csc.rsp
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csi.exe
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csi.exe.config
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csi.rsp
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.AppContext.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Console.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.IO.Compression.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Net.Http.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Net.Sockets.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.ValueTuple.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Xml.XPath.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\vbc.exe
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\vbc.exe.config
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\vbc.rsp
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\VBCSCompiler.exe
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Helpers.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Mvc.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Razor.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.Deployment.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.Razor.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Razor.xml
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.xml
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.Deployment.xml
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.Razor.xml
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Helpers.xml
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Mvc.xml
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.csproj.AssemblyReference.cache
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.csproj.CoreCompileInputs.cache
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web.C4B47A75.Up2Date
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.pdb
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Net.Http.Extensions.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Net.Http.Primitives.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Net.Http.Extensions.xml
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Net.Http.Primitives.xml
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.csproj.App.config
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\Newtonsoft.Json.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\Newtonsoft.Json.xml
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\CNPM_Web_BanHang.dll.config
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\CNPM_Web_BanHang.dll
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\CNPM_Web_BanHang.pdb
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csc.exe
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csc.exe.config
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csc.rsp
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csi.exe
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csi.exe.config
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csi.rsp
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.Managed.Core.targets
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.AppContext.dll
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Collections.Immutable.dll
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Console.dll
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Globalization.Calendars.dll
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.IO.Compression.dll
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.IO.FileSystem.dll
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Net.Http.dll
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Net.Sockets.dll
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Reflection.Metadata.dll
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.ValueTuple.dll
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Xml.XmlDocument.dll
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Xml.XPath.dll
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\vbc.exe
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\vbc.exe.config
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\vbc.rsp
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\VBCSCompiler.exe
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\VBCSCompiler.exe.config
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\Microsoft.Web.Infrastructure.dll
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\Newtonsoft.Json.dll
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Net.Http.Extensions.dll
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Net.Http.Primitives.dll
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Helpers.dll
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Mvc.dll
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Razor.dll
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.Deployment.dll
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.dll
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.Razor.dll
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\Newtonsoft.Json.xml
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Net.Http.Extensions.xml
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Net.Http.Primitives.xml
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Razor.xml
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.xml
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.Deployment.xml
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.Razor.xml
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Helpers.xml
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Mvc.xml
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.csproj.App.config
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.csproj.AssemblyReference.cache
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.csproj.CoreCompileInputs.cache
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web.C4B47A75.Up2Date
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.dll
+D:\Cnpm\DoAn_CNPM\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.pdb
+C:\Users\Admin\Downloads\DoAn_CNPM_THanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\Newtonsoft.Json.dll
+C:\Users\Admin\Downloads\DoAn_CNPM_THanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Net.Http.Extensions.dll
+C:\Users\Admin\Downloads\DoAn_CNPM_THanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Net.Http.Primitives.dll
+C:\Users\Admin\Downloads\DoAn_CNPM_THanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\Newtonsoft.Json.xml
+C:\Users\Admin\Downloads\DoAn_CNPM_THanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Net.Http.Extensions.xml
+C:\Users\Admin\Downloads\DoAn_CNPM_THanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Net.Http.Primitives.xml
+C:\Users\Admin\Downloads\DoAn_CNPM_THanh\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.csproj.App.config
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\CNPM_Web_BanHang.dll.config
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\CNPM_Web_BanHang.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\CNPM_Web_BanHang.pdb
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csc.exe
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csc.exe.config
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csc.rsp
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csi.exe
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csi.exe.config
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csi.rsp
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.AppContext.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Console.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.IO.Compression.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Net.Http.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Net.Sockets.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.ValueTuple.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Xml.XPath.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\vbc.exe
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\vbc.exe.config
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\vbc.rsp
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\VBCSCompiler.exe
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\Newtonsoft.Json.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Net.Http.Extensions.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Net.Http.Primitives.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Helpers.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Mvc.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Razor.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.Deployment.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.Razor.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\Newtonsoft.Json.xml
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Net.Http.Extensions.xml
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Net.Http.Primitives.xml
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Razor.xml
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.xml
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.Deployment.xml
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.Razor.xml
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Helpers.xml
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Mvc.xml
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.csproj.App.config
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.csproj.AssemblyReference.cache
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.csproj.CoreCompileInputs.cache
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web.C4B47A75.Up2Date
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.pdb
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\CNPM_Web_BanHang.dll.config
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\CNPM_Web_BanHang.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\CNPM_Web_BanHang.pdb
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csc.exe
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csc.exe.config
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csc.rsp
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csi.exe
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csi.exe.config
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csi.rsp
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.AppContext.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Console.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.IO.Compression.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Net.Http.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Net.Sockets.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.ValueTuple.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Xml.XPath.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\vbc.exe
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\vbc.exe.config
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\vbc.rsp
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\VBCSCompiler.exe
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\Newtonsoft.Json.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Net.Http.Extensions.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Net.Http.Primitives.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Helpers.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Mvc.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Razor.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.Deployment.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.Razor.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\Newtonsoft.Json.xml
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Net.Http.Extensions.xml
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Net.Http.Primitives.xml
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Razor.xml
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.xml
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.Deployment.xml
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.Razor.xml
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Helpers.xml
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Mvc.xml
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.csproj.App.config
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.csproj.AssemblyReference.cache
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.csproj.CoreCompileInputs.cache
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web.C4B47A75.Up2Date
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.dll
+C:\Users\MyPC\Desktop\DoAn_CNPM test (1)\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.pdb
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\CNPM_Web_BanHang.dll.config
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\CNPM_Web_BanHang.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\CNPM_Web_BanHang.pdb
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csc.exe
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csc.exe.config
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csc.rsp
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csi.exe
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csi.exe.config
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csi.rsp
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.AppContext.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Console.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.IO.Compression.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Net.Http.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Net.Sockets.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.ValueTuple.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Xml.XPath.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\vbc.exe
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\vbc.exe.config
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\vbc.rsp
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\VBCSCompiler.exe
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\Newtonsoft.Json.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Net.Http.Extensions.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Net.Http.Primitives.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Helpers.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Mvc.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Razor.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.Deployment.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.Razor.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\Newtonsoft.Json.xml
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Net.Http.Extensions.xml
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Net.Http.Primitives.xml
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Razor.xml
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.xml
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.Deployment.xml
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.Razor.xml
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Helpers.xml
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Mvc.xml
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.csproj.App.config
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.csproj.AssemblyReference.cache
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web.C4B47A75.Up2Date
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test (1)\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.pdb
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\CNPM_Web_BanHang.dll.config
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\CNPM_Web_BanHang.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\CNPM_Web_BanHang.pdb
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csc.exe
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csc.exe.config
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csc.rsp
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csi.exe
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csi.exe.config
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csi.rsp
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.AppContext.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Console.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.IO.Compression.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Net.Http.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Net.Sockets.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.ValueTuple.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Xml.XPath.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\vbc.exe
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\vbc.exe.config
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\vbc.rsp
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\VBCSCompiler.exe
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\Newtonsoft.Json.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Net.Http.Extensions.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Net.Http.Primitives.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Helpers.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Mvc.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Razor.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.Deployment.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.Razor.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\Newtonsoft.Json.xml
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Net.Http.Extensions.xml
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Net.Http.Primitives.xml
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Razor.xml
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.xml
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.Deployment.xml
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.Razor.xml
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Helpers.xml
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Mvc.xml
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.csproj.App.config
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.csproj.AssemblyReference.cache
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web.C4B47A75.Up2Date
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.pdb
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\CNPM_Web_BanHang.dll.config
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\CNPM_Web_BanHang.dll
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\CNPM_Web_BanHang.pdb
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csc.exe
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csc.exe.config
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csc.rsp
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csi.exe
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csi.exe.config
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csi.rsp
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.AppContext.dll
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Console.dll
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.IO.Compression.dll
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Net.Http.dll
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Net.Sockets.dll
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.ValueTuple.dll
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Xml.XPath.dll
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\vbc.exe
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\vbc.exe.config
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\vbc.rsp
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\VBCSCompiler.exe
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\Newtonsoft.Json.dll
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Net.Http.Extensions.dll
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Net.Http.Primitives.dll
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Helpers.dll
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Mvc.dll
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Razor.dll
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.Deployment.dll
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.dll
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.Razor.dll
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\Newtonsoft.Json.xml
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Net.Http.Extensions.xml
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Net.Http.Primitives.xml
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Razor.xml
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.xml
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.Deployment.xml
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.Razor.xml
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Helpers.xml
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Mvc.xml
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.csproj.App.config
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.csproj.AssemblyReference.cache
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web.C4B47A75.Up2Date
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.dll
+C:\Users\ASUS\.vscode\TEXT\DoAn_CNPM test\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.pdb
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\CNPM_Web_BanHang.dll.config
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\CNPM_Web_BanHang.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\CNPM_Web_BanHang.pdb
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csc.exe
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csc.exe.config
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csc.rsp
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csi.exe
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csi.exe.config
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csi.rsp
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.AppContext.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Console.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.IO.Compression.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Net.Http.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Net.Sockets.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.ValueTuple.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Xml.XPath.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\vbc.exe
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\vbc.exe.config
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\vbc.rsp
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\VBCSCompiler.exe
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\Newtonsoft.Json.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Net.Http.Extensions.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Net.Http.Primitives.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Helpers.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Mvc.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Razor.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.Deployment.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.Razor.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\Newtonsoft.Json.xml
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Net.Http.Extensions.xml
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Net.Http.Primitives.xml
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Razor.xml
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.xml
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.Deployment.xml
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.Razor.xml
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Helpers.xml
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Mvc.xml
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.csproj.App.config
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.csproj.AssemblyReference.cache
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web.C4B47A75.Up2Date
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.dll
+C:\Users\Admin\Downloads\DoAn_CNPM test Tu\DoAn_CNPM\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.pdb
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\CNPM_Web_BanHang.dll.config
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\CNPM_Web_BanHang.dll
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\CNPM_Web_BanHang.pdb
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csc.exe
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csc.exe.config
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csc.rsp
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csi.exe
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csi.exe.config
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\csi.rsp
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.AppContext.dll
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Console.dll
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.IO.Compression.dll
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Net.Http.dll
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Net.Sockets.dll
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.ValueTuple.dll
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Xml.XPath.dll
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\vbc.exe
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\vbc.exe.config
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\vbc.rsp
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\VBCSCompiler.exe
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\Newtonsoft.Json.dll
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Net.Http.Extensions.dll
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Net.Http.Primitives.dll
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Helpers.dll
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Mvc.dll
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Razor.dll
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.Deployment.dll
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.dll
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.Razor.dll
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\Newtonsoft.Json.xml
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Net.Http.Extensions.xml
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Net.Http.Primitives.xml
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Razor.xml
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.xml
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.Deployment.xml
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Webpages.Razor.xml
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Helpers.xml
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\System.Web.Mvc.xml
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.csproj.App.config
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.csproj.AssemblyReference.cache
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web.C4B47A75.Up2Date
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.dll
+C:\Users\Admin\Downloads\Nhom3_SourceCode\CNPM_Web_BanHang\CNPM_Web_BanHang\obj\Debug\CNPM_Web_BanHang.pdb

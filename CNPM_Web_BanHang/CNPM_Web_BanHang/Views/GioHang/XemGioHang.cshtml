@@ -1,0 +1,106 @@
+﻿@model IEnumerable<CNPM_Web_BanHang.Models.CTGH>
+
+@{
+    ViewBag.Title = "Giỏ Hàng";
+    Layout = "~/Views/Shared/_LayoutPage.cshtml";
+}
+
+<h2 class="mb-4">Giỏ hàng của bạn</h2>
+
+@if (!Model.Any())
+{
+    <div class="alert alert-info">
+        Giỏ hàng của bạn đang trống.
+    </div>
+    <a href="@Url.Action("Index", "SanPham")" class="btn btn-primary">Tiếp tục mua sắm</a>
+    return;
+}
+
+<table class="table table-bordered table-hover align-middle">
+    <thead class="table-dark">
+        <tr>
+            <th>Hình ảnh</th>
+            <th>Sản phẩm</th>
+            <th>Giá</th>
+            <th>Số lượng</th>
+            <th>Tạm tính</th>
+            <th></th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @{
+            decimal tongTien = 0;
+        }
+
+        @foreach (var item in Model)
+        {
+            var sp = item.SanPham;
+            decimal donGia = sp.GiaSP ?? 0;
+            decimal tamTinh = donGia * (item.SoLuong ?? 0);
+
+            tongTien += tamTinh;
+
+
+            <tr>
+                <td style="width:100px">
+                    <img src="@Url.Content("~/Content/Images/" + sp.ImageSP)"
+                         class="img-thumbnail"
+                         style="width:80px; height:80px; object-fit:cover;" />
+                </td>
+
+                <td>
+                    <strong>@(sp.TenSP ?? "-")</strong><br />
+                    <small class="text-muted">
+                        @(sp.LoaiSP?.TenLoai ?? "-") - @(sp.XuatXu?.NoiXuatXu ?? "-")
+                    </small>
+                </td>
+
+                <td class="text-danger fw-bold">
+                    @string.Format("{0:N0} ₫", donGia)
+                </td>
+
+                <td style="width:160px">
+                    @using (Html.BeginForm("CapNhatSoLuong", "GioHang", FormMethod.Post))
+                    {
+                        @Html.Hidden("maSP", sp.MaSP)
+                        <div class="input-group">
+                            <span class="input-group-text"></span>
+                            <input type="number" name="soLuongMoi" class="form-control"
+                                   value="@item.SoLuong" />
+                            <span class="input-group-text">
+                                @(item.SanPham.DonViTinh?.TenDVT ?? "-")
+                            </span>
+                            <button type="submit" class="btn btn-primary btn-sm">
+                                Cập nhật
+                            </button>
+                        </div>
+                    }
+                </td>
+
+
+                <td class="fw-bold text-primary">
+                    @string.Format("{0:N0} ₫", tamTinh)
+                </td>
+
+                <td style="width:80px">
+                    <a href="@Url.Action("XoaKhoiGio", "GioHang", new { maSP = sp.MaSP })"
+                       class="btn btn-danger btn-sm">
+                        Xóa
+                    </a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<div class="d-flex justify-content-between align-items-center mt-4">
+    <a href="@Url.Action("Index", "Home")" class="btn btn-secondary">
+        ← Tiếp tục mua sắm
+    </a>
+    <h3 class="text-danger">Tổng tiền: @string.Format("{0:N0} ₫", ViewBag.TongTien)</h3>
+
+    <a href="@Url.Action("ThanhToan", "GioHang")" class="btn btn-success btn-lg">Thanh toán →</a>
+
+
+</div>

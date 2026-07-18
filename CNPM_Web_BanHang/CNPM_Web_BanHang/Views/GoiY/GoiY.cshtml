@@ -1,0 +1,175 @@
+﻿@model CNPM_Web_BanHang.Models.GoiYResponse
+@{
+    ViewBag.Title = "Gợi ý món ăn";
+    var isLoggedIn = Session["User"] != null; // Kiểm tra đăng nhập
+                                              // Lấy danh sách Loại Món Ăn từ ViewBag, đảm bảo nó không null
+    var listLoaiMonAn = ViewBag.ListLoaiMonAn as List<string> ?? new List<string>();
+}
+
+<div class="container mt-4">
+
+    @if (!string.IsNullOrEmpty(ViewBag.Error))
+    {
+        <div class="alert alert-warning">
+            @ViewBag.Error
+        </div>
+    }
+
+    @if (!string.IsNullOrEmpty(ViewBag.Success as string))
+    {
+        <div class="alert alert-success">
+            @ViewBag.Success
+        </div>
+    }
+
+    @if (!string.IsNullOrEmpty(ViewBag.Info as string))
+    {
+        <div class="alert alert-info">
+            @ViewBag.Info
+        </div>
+    }
+
+
+
+    <div class="card p-3 mb-5 shadow-sm">
+        <h4 class="card-title">Tìm kiếm món ăn</h4>
+        @using (Html.BeginForm("GoiY", "GoiY", FormMethod.Get))
+        {
+            <div class="row g-3 align-items-end">
+                <div class="col-md-4">
+                    <label for="searchName" class="form-label">Tên món ăn</label>
+                    <input type="text" class="form-control" id="searchName" name="searchName"
+                           value="@ViewBag.SearchName" placeholder="Nhập tên món ăn..." />
+                </div>
+
+                <div class="col-md-3">
+                    <label for="loaiMonAn" class="form-label">Loại món ăn</label>
+                    <select class="form-select" id="loaiMonAn" name="loaiMonAn">
+                        <option value="">-- Tất cả loại --</option>
+                        @foreach (var loai in listLoaiMonAn.Distinct())
+                        {
+                            <option value="@loai" selected="@(ViewBag.LoaiMonAn == loai ? "selected" : null)">
+                                @loai
+                            </option>
+                        }
+                    </select>
+                </div>
+
+                <div class="col-md-3">
+                    <label class="form-label">Calo</label>
+                    <div class="input-group">
+                        <input type="number" class="form-control" name="minCalo" value="@ViewBag.MinCalo" placeholder="Min" min="0" />
+                        <span class="input-group-text">-</span>
+                        <input type="number" class="form-control" name="maxCalo" value="@ViewBag.MaxCalo" placeholder="Max" min="0" />
+                    </div>
+                </div>
+
+                <div class="col-md-2 d-grid gap-2">
+                    <button type="submit" class="btn btn-success">Tìm kiếm</button>
+                    <a href="@Url.Action("GoiY", "GoiY")" class="btn btn-outline-secondary">Đặt lại</a>
+                </div>
+            </div>
+        }
+    </div>
+
+
+    <h2> Món yêu thích của bạn</h2>
+    <div class="row">
+        @if (Model.MonYeuThich != null && Model.MonYeuThich.Any())
+        {
+            foreach (var mon in Model.MonYeuThich)
+            {
+                <div class="col-md-3 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img class="card-img-top" src="~/Content/Images/@mon.HinhAnh" alt="@mon.TenMonAn" style="height:180px; object-fit:cover;" />
+                        <div class="card-body">
+                            <h5 class="card-title">@mon.TenMonAn</h5>
+                            <p class="card-text text-danger fw-bold"><i class="bi bi-clock"></i> @mon.ThoiGianNau</p>
+                            <p class="card-text">
+                                <small class="text-muted">
+                                    @(mon.LoaiMonAn ?? "Không rõ loại") • @mon.SoNguoi người • @mon.Calo Calo
+                                </small>
+                            </p>
+                            <a href="@Url.Action("ChiTietMonAn", "Home", new { id = mon.MaMonAn })" class="btn btn-primary w-100 mb-2">Xem chi tiết</a>
+
+                            @if (isLoggedIn)
+                            {
+                                using (Html.BeginForm("XoaYeuThich", "Home", new { id = mon.MaMonAn }, FormMethod.Post))
+                                {
+                                    <button type="submit" class="btn btn-danger w-100">
+                                        <i class="bi bi-heart-fill"></i> Bỏ món yêu thích
+                                    </button>
+                                }
+                            }
+                        </div>
+                    </div>
+                </div>
+            }
+        }
+        else
+        {
+            <div class="col-12">
+                <div class="alert alert-info">
+                    @if (isLoggedIn)
+                    {
+                        <text>Bạn chưa có món yêu thích nào. Hãy thêm món ưa thích của bạn!</text>
+                    }
+                    else
+                    {
+                        <text>Vui lòng đăng nhập để xem món yêu thích.</text>
+                    }
+                </div>
+            </div>
+        }
+    </div>
+
+    <h2 class="mt-5">Món ăn gợi ý cho bạn</h2>
+    <div class="row">
+        @if (Model.GoiYMonAn != null && Model.GoiYMonAn.Any())
+        {
+            foreach (var mon in Model.GoiYMonAn)
+            {
+                <div class="col-md-3 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img class="card-img-top" src="~/Content/Images/@mon.HinhAnh" alt="@mon.TenMonAn" style="height:180px; object-fit:cover;" />
+                        <div class="card-body">
+                            <h5 class="card-title">@mon.TenMonAn</h5>
+                            <p class="card-text text-danger fw-bold"><i class="bi bi-clock"></i> @mon.ThoiGianNau</p>
+                            <p class="card-text">
+                                <small class="text-muted">
+                                    @(mon.LoaiMonAn ?? "Không rõ loại") • @mon.SoNguoi người • @mon.Calo Calo
+                                </small>
+                            </p>
+                            <a href="@Url.Action("ChiTietMonAn", "Home", new { id = mon.MaMonAn })" class="btn btn-primary w-100 mb-2">Xem chi tiết</a>
+
+                            @* CHỈ HIỆN NÚT KHI ĐÃ ĐĂNG NHẬP *@
+                            @if (isLoggedIn)
+                            {
+                                using (Html.BeginForm("ThemYeuThich", "Home", new { id = mon.MaMonAn }, FormMethod.Post))
+                                {
+                                    <button type="submit" class="btn btn-outline-danger w-100">
+                                        <i class="bi bi-heart"></i> Lưu món yêu thích
+                                    </button>
+                                }
+                            }
+                            else
+                            {
+                                <a href="@Url.Action("Login", "Account")" class="btn btn-outline-secondary w-100">
+                                    <i class="bi bi-person"></i> Đăng nhập để lưu
+                                </a>
+                            }
+                        </div>
+                    </div>
+                </div>
+            }
+        }
+        else
+        {
+            <div class="col-12">
+                <div class="alert alert-info">
+                    Không có món gợi ý nào phù hợp với tiêu chí tìm kiếm của bạn.
+                </div>
+            </div>
+        }
+    </div>
+</div>

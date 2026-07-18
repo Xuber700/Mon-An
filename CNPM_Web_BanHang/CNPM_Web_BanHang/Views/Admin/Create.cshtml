@@ -1,0 +1,62 @@
+﻿@{
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+    ViewBag.Title = "Tạo người dùng mới";
+}
+
+<h2>Tạo người dùng mới</h2>
+
+@if (TempData["Error"] != null)
+{
+    <div class="alert alert-danger">@TempData["Error"]</div>
+}
+
+@if (TempData["Success"] != null)
+{
+    <div class="alert alert-success">@TempData["Success"]</div>
+}
+
+@using (Html.BeginForm("Create", "Admin", FormMethod.Post, new { enctype = "multipart/form-data" }))
+{
+    <div style="color:#fedee1" class="mb-3">
+        <label class="form-label">Tên người dùng</label>
+        <input type="text" name="TenND" class="form-control" required />
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Email (Gmail)</label>
+        <input type="email" name="Gmail" class="form-control" required />
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Mật khẩu</label>
+        <input type="password" name="Password" class="form-control" required />
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Số điện thoại</label>
+        <input type="text" name="SDT" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Địa chỉ</label>
+        <input type="text" name="DiaChi" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Chọn avatar</label>
+        <input type="file" name="AvatarFile" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Chọn Role</label>
+        <select name="RoleID" class="form-select" required>
+            @foreach (var role in ViewBag.Roles)
+            {
+                <option value="@role.RoleID">@role.RoleName</option>
+            }
+        </select>
+    </div>
+
+    <button type="submit" class="btn btn-success">Tạo mới</button>
+    <a href="@Url.Action("Users", "Admin")" class="btn btn-secondary">Hủy</a>
+}

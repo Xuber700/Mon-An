@@ -1,0 +1,70 @@
+﻿@model CNPM_Web_BanHang.Models.SanPham
+
+@{
+    ViewBag.Title = "Sửa Sản phẩm";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+
+<h2 class="mb-4">Sửa Sản phẩm</h2>
+
+@using (Html.BeginForm("Edit", "SanPham", FormMethod.Post,
+        new { enctype = "multipart/form-data" }))
+{
+    @Html.AntiForgeryToken()
+    @Html.HiddenFor(m => m.MaSP)
+    @Html.HiddenFor(m => m.ImageSP)
+
+    <div class="card p-4">
+        <div class="row">
+            <div class="col-md-7">
+
+                <div class="mb-3">
+                    @Html.LabelFor(m => m.TenSP, "Tên sản phẩm")
+                    @Html.TextBoxFor(m => m.TenSP, new { @class = "form-control" })
+                    @Html.ValidationMessageFor(m => m.TenSP, "", new { @class = "text-danger" })
+                </div>
+
+                <div class="mb-3">
+                    @Html.LabelFor(m => m.GiaSP, "Giá sản phẩm")
+                    @Html.TextBoxFor(m => m.GiaSP, new { @class = "form-control", type = "number", step = "0.01" })
+                </div>
+
+                <div class="mb-3">
+                    @Html.Label("Loại sản phẩm")
+                    @Html.DropDownList("MaLoai", null, "-- Chọn loại --", new { @class = "form-select" })
+                </div>
+
+                <div class="mb-3">
+                    @Html.Label("Xuất xứ")
+                    @Html.DropDownList("MaXuatXu", null, "-- Chọn xuất xứ --", new { @class = "form-select" })
+                </div>
+
+                <div class="mb-3">
+                    @Html.Label("Đơn vị tính")
+                    @Html.DropDownList("MaDVT", null, "-- Chọn đơn vị --", new { @class = "form-select" })
+                </div>
+
+                <div class="mt-4">
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-save"></i> Cập nhật
+                    </button>
+                    @Html.ActionLink("Quay lại", "Index", null, new { @class = "btn btn-secondary ms-2" })
+                </div>
+            </div>
+
+            <div class="col-md-5">
+                <label>Ảnh hiện tại</label>
+                <div class="mb-3">
+                    <img src="@Url.Content("~/Content/Images/" + Model.ImageSP)"
+                         class="img-fluid rounded"
+                         style="max-height:250px;" />
+                </div>
+
+                <div class="mb-3">
+                    <label>Đổi ảnh mới</label>
+                    <input type="file" name="uploadImage" class="form-control" />
+                </div>
+            </div>
+        </div>
+    </div>
+}

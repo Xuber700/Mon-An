@@ -1,0 +1,44 @@
+[
+  {
+    "ContainingType": "GoiYMonAn.Controllers.GoiYMonAnController",
+    "Method": "GetAll",
+    "RelativePath": "api/GoiYMonAn",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GoiYMonAn.Controllers.GoiYMonAnController",
+    "Method": "GoiYMonAn",
+    "RelativePath": "api/GoiYMonAn/GoiY/{maUser}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "maUser",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GoiYMonAn.Controllers.GoiYMonAnController",
+    "Method": "GoiYTheoYeuThich",
+    "RelativePath": "api/GoiYMonAn/GoiY/YeuThich/{maUser}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "maUser",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

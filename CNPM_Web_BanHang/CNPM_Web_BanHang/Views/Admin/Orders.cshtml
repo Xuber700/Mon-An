@@ -1,0 +1,115 @@
+﻿@model IEnumerable<CNPM_Web_BanHang.Models.OrderViewModel>
+@{
+    ViewBag.Title = "Quản lý đơn hàng";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+    var statusList = ViewBag.StatusList as List<string>;
+}
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h2>Danh sách đơn hàng</h2>
+</div>
+
+<div class="card mb-4 shadow-sm">
+    <div class="card-body py-3">
+        @using (Html.BeginForm("Orders", "Admin", FormMethod.Get, new { @class = "form-inline" }))
+        {
+            <label class="mr-2 font-weight-bold">Trạng thái:</label>
+            <select name="statusKeyword" class="form-control mr-3" onchange="this.form.submit()">
+                <option value="">-- Tất cả --</option>
+                @if (statusList != null)
+                {
+                    foreach (var status in statusList)
+                    {
+                        <option value="@status" @(Request["statusKeyword"] == status ? "selected" : "")>@status</option>
+                    }
+                }
+            </select>
+        }
+    </div>
+</div>
+
+<div class="table-responsive shadow-sm">
+    <table class="table table-bordered table-hover bg-white mb-0">
+        <thead class="thead-light">
+            <tr>
+                <th class="text-center">ID</th>
+                <th>Khách hàng</th>
+                <th class="text-center">Tổng số lượng</th>
+                <th class="text-right">Tổng tiền</th>
+                <th class="text-center">Trạng thái</th>
+                <th class="text-center">Hành động</th>
+            </tr>
+        </thead>
+        <tbody>
+            @if (Model != null && Model.Any())
+            {
+                foreach (var item in Model)
+                {
+                    <tr>
+                        <td class="text-center font-weight-bold align-middle">@item.MaDonHang</td>
+                        <td class="align-middle">
+                            <span class="font-weight-bold text-dark">@item.TenKhachHang</span>
+                        </td>
+                        <td class="text-center align-middle">@item.SoLuongSanPham</td>
+                        <td class="text-right text-success font-weight-bold align-middle">
+                            @string.Format("{0:N0} đ", item.TongTien)
+                        </td>
+
+                        <td class="text-center align-middle">
+                            @{
+                                // 1. Trim() để xoá khoảng trắng thừa nếu database bị lỗi
+                                string status = item.TrangThai != null ? item.TrangThai.Trim() : "";
+
+                                string styleColor = ""; // Biến chứa mã màu CSS trực tiếp
+
+                                if (status == "Chờ xác nhận")
+                                {
+                                    // Màu Vàng (#ffc107) - Chữ Đen (#000000)
+                                    styleColor = "background-color: #ffc107; color: #000000;";
+                                }
+                                else if (status == "Đang giao")
+                                {
+                                    // Màu Xanh Dương (#17a2b8) - Chữ Trắng (#ffffff)
+                                    styleColor = "background-color: #17a2b8; color: #ffffff;";
+                                }
+                                else if (status == "Hoàn thành")
+                                {
+                                    // Màu Xanh Lá (#28a745) - Chữ Trắng (#ffffff)
+                                    styleColor = "background-color: #28a745; color: #ffffff;";
+                                }
+                                else if (status == "Huỷ")
+                                {
+                                    // Màu Đỏ (#dc3545) - Chữ Trắng (#ffffff)
+                                    styleColor = "background-color: #dc3545; color: #ffffff;";
+                                }
+                                else
+                                {
+                                    // Mặc định màu Xám
+                                    styleColor = "background-color: #6c757d; color: #ffffff;";
+                                }
+                            }
+
+                            <span class="badge p-2 shadow-sm" style="@styleColor font-size: 0.9rem; min-width: 110px; border: 1px solid rgba(0,0,0,0.1);">
+                                @status
+                            </span>
+                        </td>
+                        <td class="text-center align-middle">
+                            <a href="@Url.Action("OrderDetails", "Admin", new { id = item.MaDonHang })" class="btn btn-sm btn-outline-primary">
+                                <i class="fa fa-eye"></i> Xem chi tiết
+                            </a>
+                        </td>
+                    </tr>
+                }
+            }
+            else
+            {
+                <tr>
+                    <td colspan="6" class="text-center text-muted py-4">
+                        <i class="fa fa-search mb-2" style="font-size: 20px;"></i><br />
+                        Không tìm thấy đơn hàng nào phù hợp.
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

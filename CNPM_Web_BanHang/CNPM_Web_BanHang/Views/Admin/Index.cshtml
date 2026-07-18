@@ -1,0 +1,52 @@
+﻿@{
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+    ViewBag.Title = "Admin Index";
+}
+<style>
+    .borderStyle{
+        border:3px solid;
+    }
+</style>
+
+<h2>Trang quản trị hệ thống</h2>
+
+<hr />
+
+<div class="row">
+    <div class="col-md-4">
+        <div class="card rounded-4 border-primary mb-3 borderStyle">
+            <div class="card-body">
+                <h5 class="card-title">Người dùng</h5>
+                <p class="card-text">Quản lý tài khoản hệ thống</p>
+                <a href="@Url.Action("Users","Admin")" class="btn btn-primary">Xem</a>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card rounded-4 border-success mb-3 borderStyle">
+            <div class="card-body">
+                <h5 class="card-title">Sản phẩm</h5>
+                <p class="card-text">Quản lý sản phẩm</p>
+                <a href="@Url.Action("Index","SanPham")" class="btn btn-primary">Xem</a>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card rounded-4 border-dark mb-3 borderStyle">
+            <div class="card-body">
+                <h5 class="card-title">Đơn hàng</h5>
+                <p class="card-text">Quản lý đơn hàng</p>
+                <a href="@Url.Action("Orders","Admin")" class="btn btn-primary">Xem</a>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card rounded-4 border-secondary mb-3 borderStyle">
+            <div class="card-body">
+                <h5 class="card-title">Thống kê</h5>
+                <p class="card-text">Thống kê danh thu</p>
+                <a href="@Url.Action("DoanhThuNam","ThongKe")" class="btn btn-primary">Xem</a>
+            </div>
+        </div>
+    </div>
+</div>

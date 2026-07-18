@@ -1,0 +1,10 @@
+﻿### Lấy danh sách TenSP
+GET https://localhost:7250/api/sanpham/ten
+Accept: application/json
+
+###
+
+### Lấy TenSP theo MaSP
+GET https://localhost:7250/api/sanpham/ten/3
+Accept: application/json
+

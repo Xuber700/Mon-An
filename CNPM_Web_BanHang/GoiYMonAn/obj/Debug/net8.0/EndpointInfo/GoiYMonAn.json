@@ -1,0 +1,68 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "GoiYMonAn",
+    "version": "1.0"
+  },
+  "paths": {
+    "/api/GoiYMonAn": {
+      "get": {
+        "tags": [
+          "GoiYMonAn"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/GoiYMonAn/GoiY/{maUser}": {
+      "get": {
+        "tags": [
+          "GoiYMonAn"
+        ],
+        "parameters": [
+          {
+            "name": "maUser",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/GoiYMonAn/GoiY/YeuThich/{maUser}": {
+      "get": {
+        "tags": [
+          "GoiYMonAn"
+        ],
+        "parameters": [
+          {
+            "name": "maUser",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  },
+  "components": { }
+}

@@ -1,0 +1,55 @@
+﻿@model IEnumerable<CNPM_Web_BanHang.Models.CTHD>
+
+<h2>Xác nhận thanh toán</h2>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Sản phẩm</th>
+            <th>Số lượng</th>
+            <th>Thành tiền</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>
+                    <img src="@Url.Content("~/Content/Images/" + item.SanPham.ImageSP)"
+                         class="img-thumbnail"
+                         style="width:80px; height:80px; object-fit:cover;" />
+                </td>
+                <td>@item.SanPham.TenSP</td>
+                <td>@item.SoLuong</td>
+                <td>@string.Format("{0:N0} ₫", item.ThanhTien)</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+@{
+    decimal tongTien = Model.Sum(c => c.ThanhTien ?? 0);
+}
+<h3>Tổng tiền: @string.Format("{0:N0} ₫", tongTien)</h3>
+
+
+@using (Html.BeginForm())
+{
+
+    <div class="mb-3">
+        <label>Số điện thoại nhận:</label>
+        <input type="text" name="sdtNhan" class="form-control" required />
+    </div>
+    <div class="mb-3">
+        <label>Địa chỉ nhận:</label>
+        <input type="text" name="diaChiNhan" class="form-control" required />
+    </div>
+    <div class="mb-3">
+        <label>Phương thức thanh toán:</label>
+        <select name="phuongThucThanhToan" class="form-control">
+            <option value="Tiền mặt">Tiền mặt</option>
+            <option value="Chuyển khoản">Chuyển khoản</option>
+        </select>
+    </div>
+    <button type="submit" class="btn btn-success">Xác nhận thanh toán</button>
+}
